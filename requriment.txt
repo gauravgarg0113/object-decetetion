@@ -1,0 +1,10 @@
+asyncio
+websockets
+joblib
+numpy
+customtkinter
+queue
+pillow
+pandas
+scikit-learn
+numpy
